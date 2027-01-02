@@ -1,35 +1,26 @@
-<a href="https://www.linkedin.com/in/isatyajeet9/">
-  <img src="assets/hero.svg" width="100%" alt="Satyajeet Nayak — full-stack developer in Bhubaneswar. Google Cloud Arcade Legend, HackerRank 5 star, MCA '27 at ITER, SOA. Build, ship, scale, repeat." />
-</a>
+<a href="https://isatyajeet.in"><img width="100%" src="./assets/dusk.svg" alt="Satyajeet Nayak · Full-stack developer · Bhubaneswar, India" /></a>
 
-<br />
+<p align="center"><a href="https://isatyajeet.in"><b>Portfolio ↗</b></a>　 ·　 <a href="https://www.linkedin.com/in/isatyajeet9/">LinkedIn</a>　 ·　 <a href="https://x.com/isatyajeet9">X</a>　 ·　 <a href="mailto:satyajeetnayak58@gmail.com">Email</a></p>
 
-<img src="assets/wins.svg" width="100%" alt="Wins: 1st at Google DevFest Bhubaneswar Cloud Track Codelab (Nov 2025); 3rd at MayaVyuh: The Prompt War as team lead; HackerRank 5 star in Problem Solving; 389 contributions in the last year." />
+I’m finishing my MCA at **ITER, SOA** in 2027. I work mostly with **React, TypeScript and Python**. I like building tools for people I know, starting with my classmates.
 
-<img src="assets/certs.svg" width="100%" alt="Credentials: Google Cloud Arcade Legend; Anthropic — Claude with Google Cloud's Vertex AI; HackerRank Frontend Developer (React); Infosys Springboard Front End Web Developer." />
+### Selected projects
 
-<p align="right">
-  <sub>
-    <a href="https://github.com/isatyajeet9?tab=repositories">all repos ↗</a>&nbsp;&nbsp;
-    <a href="https://www.linkedin.com/in/isatyajeet9/">linkedin ↗</a>&nbsp;&nbsp;
-    new projects dropping soon ✦
-  </sub>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<sub>01　/　RESEARCH TOOLS</sub>
+<h3><a href="https://github.com/isatyajeet9/credence">Credence ↗</a></h3>
+<p>Two classmates and I built a plagiarism checker that shows each flagged passage alongside its source. Readers can check the evidence behind the score.</p>
+<sub>Next.js　·　FastAPI　·　PostgreSQL</sub>
+</td>
+<td width="50%" valign="top">
+<sub>02　/　EDUCATION</sub>
+<h3><a href="https://mcawallah.in">MCA Wallah ↗</a></h3>
+<p>I built a searchable library of notes, assignments and past exam papers for my classmates. Students across all four MCA sections at ITER now use it.</p>
+<sub>Next.js　·　TypeScript　·　Supabase</sub>
+</td>
+</tr>
+</table>
 
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isatyajeet9/isatyajeet9/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/isatyajeet9/isatyajeet9/output/snake-light.svg" />
-  <img width="100%" alt="Contribution graph being eaten by a green snake" src="https://raw.githubusercontent.com/isatyajeet9/isatyajeet9/output/snake-light.svg" />
-</picture>
-
-<br /><br />
-
-<img src="assets/contact.svg" width="100%" alt="Got an idea? Let's ship it. Open to internships, collaborations and interesting projects." />
-
-<p><a href="mailto:satyajeetnayak58@gmail.com"><img src="assets/link-email.svg" width="33.33%" alt="Email satyajeetnayak58@gmail.com" /></a><a href="https://www.linkedin.com/in/isatyajeet9/"><img src="assets/link-linkedin.svg" width="33.33%" alt="LinkedIn in/isatyajeet9" /></a><a href="https://x.com/isatyajeet9"><img src="assets/link-x.svg" width="33.33%" alt="X @isatyajeet9" /></a></p>
-
-<p align="right">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=isatyajeet9.isatyajeet9&left_color=%230C0D0C&right_color=%233DDC84" alt="visitors" />
-</p>
+<sub>1st place · Cloud Track Codelab, Google DevFest Bhubaneswar 2025　 /　 <a href="https://github.com/isatyajeet9/dsa-practice-log">DSA practice log ↗</a></sub>
